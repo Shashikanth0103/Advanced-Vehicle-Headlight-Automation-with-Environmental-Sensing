@@ -3,7 +3,7 @@ What It Does
 
 This project automates a vehicle’s headlight system using real-time environmental and driving data. The headlights switch between high and low beam automatically, activate fog lights when required, adjust beam spread based on speed, flash high beam on ghat roads when the horn is pressed, and trigger visual alerts during emergencies. All of this happens without manual driver input, improving safety and focus.
 
-# Components Used
+# Hardware and software  Used
 
 1. Arduino Uno
 
